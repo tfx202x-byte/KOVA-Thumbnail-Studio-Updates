@@ -1,6 +1,6 @@
 {
   "version": "0.2.0",
   "download_url": "https://github.com/tfx202x-byte/KOVA-Thumbnail-Studio-Updates/releases/download/v0.2.0/KOVA-Thumbnail-Studio.exe",
-  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
-  "notes": "Kênh cập nhật chính thức của KOVA Thumbnail Studio."
+  "sha256": "2a7100ea63a359929d09f1e95b78b7b6d4073f9e48f2042b11a4220a56058e8c",
+  "notes": "Sửa Reset Prompt, tự động kết nối kênh update GitHub và tăng độ an toàn khi cập nhật."
 }
